@@ -1,3 +1,4 @@
+# GitHub Actions supports `queue`, but actionlint's concurrency schema does not.
 paths:
   .github/workflows/vrt-approval.yml:
     ignore:
@@ -6,3 +7,6 @@ paths:
       # bundled type definitions. Tracked upstream:
       # https://github.com/rhysd/actionlint/issues/696
       - 'property "workflow_ref" is not defined in object type \{check_run_id:'
+  .github/workflows/release-please.yml:
+    ignore:
+      - 'unexpected key "queue" for "concurrency" section'
